@@ -1,0 +1,3 @@
+//step 1: to check data in reddis
+
+const data = await 
